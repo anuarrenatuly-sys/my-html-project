@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    background-color: #f4f4f4;
+    color: #222;
+  }
+  
+  header {
+    background-color: #1f4e79;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    color: white;
+    margin: 0 0 15px 0;
+  }
+  
+  nav {
+    background-color: #2d6a9f;
+    padding: 10px;
+  }
+  
+  .nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .nav-list li a {
+    text-decoration: none;
+    color: white;
+    background-color: #3d84c6;
+    padding: 10px 16px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .nav-list li a:hover {
+    background-color: #16324f;
+    transform: scale(1.1);
+  }
+  
+  main {
+    padding: 20px;
+  }
+  
+  footer {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+  }
+  
+  /* Skip link */
+  .skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: black;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    z-index: 1000;
+  }
+  
+  .skip-link:focus {
+    top: 10px;
+  }
+  
+  /* Grid */
+  .intro-grid,
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+  
+  /* Flex */
+  .gallery-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  /* Images with box model */
+  img {
+    width: 100%;
+    max-width: 300px;
+    border: 4px solid #1f4e79;
+    padding: 8px;
+    border-radius: 20px;
+    background-color: white;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  /* Hover effect */
+  img:hover {
+    transform: rotate(2deg) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* nth-child */
+  .gallery-flex img:nth-child(odd) {
+    border-radius: 50px;
+  }
+  
+  .gallery-flex img:nth-child(even) {
+    border-radius: 10px;
+  }
